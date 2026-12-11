@@ -2,6 +2,17 @@
 
 Live model usage limits (**5-hour** and **weekly** quotas) inside the **Antigravity App** right-hand Side Panel and left sidebar — no need to dig into Settings.
 
+<p align="center">
+  <img src="assets/preview.png" alt="Quota Monitor preview" width="420" />
+</p>
+
+## How to read the bars
+
+- **5 segments** = 5-hour window (1 hour per segment); **7 segments** = weekly window (1 day per segment).
+- **Colored bar** = how much of the quota has been used (`blue` = within pace, `amber` = spending faster than pace, `red` = ≥ 90% used).
+- **Vertical white marker (`|`)** = linear pace across the current window (how much time has elapsed since the window started).
+- **`запас X%` / `перерасход X%`** = difference between elapsed window time and actual consumption.
+
 ## Features
 
 - **Segmented bars**: 5 segments for the 5-hour window (1h each) and 7 segments for the weekly window (1 day each).
