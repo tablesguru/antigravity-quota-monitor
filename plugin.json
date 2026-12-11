@@ -1,0 +1,18 @@
+{
+  "name": "quota-monitor",
+  "displayName": "Quota Monitor",
+  "description": "Live Antigravity model usage limits (5-hour and weekly quotas) with segmented pace bars in the side pane and sidebar.",
+  "logo": "assets/logo.svg",
+  "version": "1.1.0",
+  "author": {
+    "name": "Kirill",
+    "url": "https://github.com/tablesguru"
+  },
+  "homepage": "https://github.com/tablesguru/antigravity-quota-monitor",
+  "repository": "https://github.com/tablesguru/antigravity-quota-monitor",
+  "suggestedPrompts": [
+    "Open the Quota Monitor panel",
+    "Show my current model usage limits",
+    "Check how much 5-hour and weekly quota I have left"
+  ]
+}
